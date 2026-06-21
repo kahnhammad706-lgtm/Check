@@ -1,0 +1,86 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gates of Olympus</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+        #game-container {
+            width: 100%;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        #deposit-container {
+            margin-top: 20px;
+        }
+        #deposit-form {
+            width: 100%;
+            padding: 20px;
+            background-color: #f2f2f2;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+        label {
+            display: block;
+            margin-bottom: 10px;
+        }
+        input[type="text"] {
+            width: 100%;
+            height: 40px;
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
+        button {
+            width: 100%;
+            height: 40px;
+            background-color: #4CAF50;
+            color: #fff;
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #3e8e41;
+        }
+    </style>
+</head>
+<body>
+    <div id="game-container">
+        <h1>Gates of Olympus</h1>
+        <div id="deposit-container">
+            <h2>Deposit</h2>
+            <form id="deposit-form">
+                <label for="number">Your Mobile Number:</label>
+                <input type="text" id="number" value="03284880021" readonly>
+                <button type="submit">Deposit</button>
+            </form>
+        </div>
+        <div id="game-area">
+            <!-- Game Area HTML Code will be here -->
+        </div>
+    </div>
+
+    <script>
+        // Deposit Form Submission
+        const depositForm = document.getElementById('deposit-form');
+        depositForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            // Deposit code will be here
+            console.log('Deposit submitted!');
+        });
+    </script>
+</body>
+</html>
